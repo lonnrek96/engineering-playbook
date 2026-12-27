@@ -39,7 +39,15 @@
 
 > 工程審查依《Engineering Playbook》的 `<提交版本>` 和 `<清單路徑>` 執行。另記受審版本。適用項附證據，不適用項寫明理由。缺清單或必要證據時維持待確認。專案有更嚴格規則時沿用。
 
-如果團隊經常審查變更，也可以使用 [技能合集](https://github.com/lonnrek96/skill) 的 `engineering-review`。它會依固定版本的手冊審查，請分別記下手冊版本與受審程式版本。
+### 安裝工程審查技能（選用）
+
+在專案目錄執行以下指令，再依提示選擇你使用的 AI 開發工具。
+
+```bash
+npx skills@latest add lonnrek96/skill --skill engineering-review
+```
+
+[engineering-review 技能](https://github.com/lonnrek96/skill#engineering-review) 會依固定版本的手冊審查，請分別記下手冊版本與受審程式版本。
 
 範例中的金額、時間與負載都是合成條件。請依實際規格替換，並自行核對 AI 引用的證據。手冊不會自動執行測試或變更專案設定。
 

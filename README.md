@@ -39,7 +39,15 @@ For a team rule, put the following in your project's existing instructions, such
 
 > For engineering reviews use Engineering Playbook at `<commit>`, checklist `<path>`. Record the candidate separately. Require evidence for every applicable check and reasons for exclusions. Keep the review open if the checklist or any required evidence is missing. Keep stricter project rules.
 
-For repeated use, the optional `engineering-review` skill in the [skill collection](https://github.com/lonnrek96/skill) specifies a fixed playbook revision. Record that version alongside the candidate. The examples use synthetic limits and describe expected outcomes. Check the evidence yourself before approving a change.
+### Install the optional review skill
+
+From your project directory, run the following command and select your coding agent when prompted.
+
+```bash
+npx skills@latest add lonnrek96/skill --skill engineering-review
+```
+
+The [engineering-review skill](https://github.com/lonnrek96/skill#engineering-review) uses a fixed playbook revision. Record that revision alongside the version you reviewed. The examples use synthetic limits and describe expected outcomes. Check the evidence yourself before approving a change.
 
 See [how to contribute](CONTRIBUTING.md#english) and [technical references](docs/design-patterns.en.md#references).
 
