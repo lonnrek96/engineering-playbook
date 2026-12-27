@@ -1,6 +1,6 @@
 # 全端軟體工程實戰手冊
 
-[English overview](README.md) · [29 項工程驗收](docs/engineering-checklist.md) · [16 個工程領域](docs/design-patterns.md#index) · [驗收表](templates/acceptance-checklist.md) · [程式碼審查表](templates/code-review.md)
+[English edition](README.md) · [29 項工程驗收](docs/engineering-checklist.md) · [16 個工程領域](docs/design-patterns.md#index) · [驗收表](templates/acceptance-checklist.md) · [程式碼審查表](templates/code-review.md)
 
 **使用者連按兩次「付款」，最後只看到一張訂單。這樣能證明只扣了一次款嗎？**
 
@@ -34,6 +34,12 @@
 先提供這個版本的變更、需求、兩份手冊和可分享的測試證據。移除帳密、個資和正式環境資料。
 
 > 依照《Engineering Playbook》檢查這次變更。先說明受影響的使用者操作和必須維持的條件，再逐項判定 29 項驗收。把每個發現連回程式位置或測試結果，分開寫預期和實際。沒有證據就標未驗，並給出能區分錯誤與合法行為的最小測試。對新增的抽象或服務，說明更簡單的方案會在哪裡失敗。只做審查。
+
+要寫進團隊既有的 `AGENTS.md`、`CLAUDE.md` 或其他專案指引，可以複製下一段。把兩個預留欄位換成審查者能讀取的版本和路徑。
+
+> 工程審查依《Engineering Playbook》的 `<提交版本>` 和 `<清單路徑>` 執行。另記受審版本。適用項附證據，不適用項寫明理由。缺清單或必要證據時維持待確認。專案有更嚴格規則時沿用。
+
+如果團隊經常審查變更，也可以使用 [技能合集](https://github.com/lonnrek96/skill) 的 `engineering-review`。它會依固定版本的手冊審查，請分別記下手冊版本與受審程式版本。
 
 範例中的金額、時間與負載都是合成條件。請依實際規格替換，並自行核對 AI 引用的證據。手冊不會自動執行測試或變更專案設定。
 
